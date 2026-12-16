@@ -1,6 +1,6 @@
 # Hi, I'm Sahel Aljohani 👋
 
-**Information Systems student at Taibah University** · Madinah, Saudi Arabia · Class of 2028
+**Information Systems student at Taibah University (Yanbu Branch)** · Saudi Arabia · Class of 2028
 
 I like building practical programs that solve everyday problems — from tools that help students plan their studies to small utilities like password checkers. I'm currently growing my skills in programming and databases.
 
@@ -13,7 +13,6 @@ I like building practical programs that solve everyday problems — from tools t
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
 ![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
@@ -35,13 +34,13 @@ I like building practical programs that solve everyday problems — from tools t
 
 ### 📫 Contact
 - GitHub: [@sahel-aljohani](https://github.com/sahel-aljohani)
-- LinkedIn: *coming soon*
+- LinkedIn: [sahel-aljohani](https://www.linkedin.com/in/sahel-aljohani)
 
 ---
 
 <div dir="rtl">
 
 ### 📝 نبذة بالعربي
-أنا **سهل الجهني**، طالب **نظم معلومات** في **جامعة طيبة** بالمدينة المنورة، ودفعتي 2028. أحب أبني برامج عملية تحل مشاكل يومية، وحالياً أطوّر مهاراتي في البرمجة وقواعد البيانات. وكل مشروع في حسابي فيه شرح كامل بالعربي والإنجليزي.
+أنا **سهل الجهني**، طالب **نظم معلومات** في **جامعة طيبة، فرع ينبع**، ودفعتي 2028. أحب أبني برامج عملية تحل مشاكل يومية، وحالياً أطوّر مهاراتي في البرمجة وقواعد البيانات. وكل مشروع في حسابي فيه شرح كامل بالعربي والإنجليزي.
 
 </div>
