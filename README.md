@@ -1,6 +1,6 @@
 # Hi, I'm Sahel Aljohani 👋
 
-**Information Systems student at Taibah University (Yanbu Branch)** · Saudi Arabia · Class of 2028
+**Information Systems student at Taibah University (Yanbu Branch)** · Madinah, Saudi Arabia · Class of 2028
 
 I like building practical programs that solve everyday problems — from tools that help students plan their studies to small utilities like password checkers. I'm currently growing my skills in programming and databases.
 
