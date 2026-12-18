@@ -22,6 +22,7 @@ I like building practical programs that solve everyday problems — from tools t
 | [Academic Performance Optimizer](https://github.com/sahel-aljohani/academic-performance-optimizer) | Desktop app that helps students focus on subjects with low grades | Java, JavaFX, OOP |
 | [Password Toolkit](https://github.com/sahel-aljohani/password-toolkit) | Generates random passwords and rates password strength | Java |
 | [Sorting and Searching Algorithms](https://github.com/sahel-aljohani/sorting-and-searching-algorithms) | Bubble, selection and insertion sort plus linear and binary search, with step-by-step traces | Java, Algorithms |
+| [Bank Account System](https://github.com/sahel-aljohani/bank-account-system) | Object-oriented bank account model with savings and checking accounts | Java, OOP |
 
 *More projects are added regularly.*
 
