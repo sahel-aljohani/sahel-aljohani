@@ -23,6 +23,7 @@ I like building practical programs that solve everyday problems — from tools t
 | [Password Toolkit](https://github.com/sahel-aljohani/password-toolkit) | Generates random passwords and rates password strength | Java |
 | [Sorting and Searching Algorithms](https://github.com/sahel-aljohani/sorting-and-searching-algorithms) | Bubble, selection and insertion sort plus linear and binary search, with step-by-step traces | Java, Algorithms |
 | [Bank Account System](https://github.com/sahel-aljohani/bank-account-system) | Object-oriented bank account model with savings and checking accounts | Java, OOP |
+| [Java Basics Quiz](https://github.com/sahel-aljohani/java-basics-quiz) | Console quiz game that tests basic Java knowledge | Java |
 
 *More projects are added regularly.*
 
