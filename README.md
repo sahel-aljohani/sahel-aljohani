@@ -24,6 +24,7 @@ I like building practical programs that solve everyday problems — from tools t
 | [Sorting and Searching Algorithms](https://github.com/sahel-aljohani/sorting-and-searching-algorithms) | Bubble, selection and insertion sort plus linear and binary search, with step-by-step traces | Java, Algorithms |
 | [Bank Account System](https://github.com/sahel-aljohani/bank-account-system) | Object-oriented bank account model with savings and checking accounts | Java, OOP |
 | [Java Basics Quiz](https://github.com/sahel-aljohani/java-basics-quiz) | Console quiz game that tests basic Java knowledge | Java |
+| [Java Fundamentals Exercises](https://github.com/sahel-aljohani/java-fundamentals-exercises) | Short programs on 2D arrays, loops, polymorphism and exception handling | Java |
 
 *More projects are added regularly.*
 
