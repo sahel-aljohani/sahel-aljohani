@@ -25,6 +25,8 @@ I like building practical programs that solve everyday problems — from tools t
 | [Bank Account System](https://github.com/sahel-aljohani/bank-account-system) | Object-oriented bank account model with savings and checking accounts | Java, OOP |
 | [Java Basics Quiz](https://github.com/sahel-aljohani/java-basics-quiz) | Console quiz game that tests basic Java knowledge | Java |
 | [Java Fundamentals Exercises](https://github.com/sahel-aljohani/java-fundamentals-exercises) | Short programs on 2D arrays, loops, polymorphism and exception handling | Java |
+| [Python Calculator](https://github.com/sahel-aljohani/python-calculator) | Command-line calculator with input validation | Python |
+| [Turtle Spiral Art](https://github.com/sahel-aljohani/turtle-spiral-art) | Colorful spirals drawn with Python turtle graphics | Python |
 
 *More projects are added regularly.*
 
